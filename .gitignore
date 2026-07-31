@@ -1,0 +1,19 @@
+# Database
+*.db
+*.db-journal
+*.db-wal
+payroll_dashboard.db
+
+# User Sensitive Data
+employees.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
